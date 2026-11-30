@@ -27,9 +27,9 @@ Example:
 
 ```json
 {
-  "server_url": "https://freetvnopaywallnoscamnoviruses.nopriating",
-  "enrollment_secret": "hehehskaurueueiajajhdh72737363$/$nsbria",
-  "heartbeat_interval": 300,
+  "server_url": "https://freetvnopaywallnoscamnovirusesunblockedonschoolinternetfreemoviesgivemeyourinfoorileakyourip.safe",
+  "enrollment_secret": "thisisclearlyfakedfbyieuwghfyhewgfyuewgfyuewgfyewgfyewgfyugweyufgewyfgewyfgyewgfyewgfywegfywegfyuwguijhwfikjkmq3wd  p[qkewqjmfjkweqnfklwejflwefiywedijweuifhweopjfiuwehfoqwkfdqGWKFOLEWFHIOHEFWHJ;WQEFGHJKWEFQJHKWEFHJKLWEFJHKEWDQu",
+  "heartbeat_interval": 1,
   "inventory_interval": 1
 }
 ```
