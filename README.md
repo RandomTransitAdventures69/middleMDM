@@ -2,7 +2,7 @@
 
 **Your devices. Your server. Your network.**
 
-middleMDM is an open-source, self-hosted Mobile Device Management (MDM) platform designed primarily for schools, small organizations, and homelab environments. It provides an alternative to cloud-dependent management platforms like Microsoft Intune.
+middleMDM is what happens if Ikea made an mdm (you have to build it and practically become a software engineer to use this)
 
 ## Features
 
